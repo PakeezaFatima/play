@@ -1,103 +1,60 @@
-import Image from "next/image";
+// src/app/page.tsx
+import React from "react";
 
 export default function Home() {
   return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-              src/app/page.tsx
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
+    <main className="min-h-screen bg-green-50 text-gray-800">
+      {/* Hero Section */}
+      <section className="bg-green-700 text-white py-20 px-6 text-center">
+        <h1 className="text-5xl font-extrabold mb-4">
+          City Playground
+        </h1>
+        <p className="text-xl mb-6">
+          A Safe & Fun Place for Sports and Activities
+        </p>
+        <button className="bg-white text-green-700 font-semibold px-8 py-3 rounded-full shadow hover:bg-gray-100 transition">
+          Visit Now
+        </button>
+      </section>
 
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:w-auto"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 w-full sm:w-auto md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
-          </a>
+      {/* About Section */}
+      <section className="py-16 px-6 md:px-20 text-center">
+        <h2 className="text-3xl font-bold mb-6">About Our Playground</h2>
+        <p className="text-lg max-w-3xl mx-auto leading-relaxed">
+          City Playground is an open space designed for children, youth, and
+          families. We provide safe play zones, sports facilities, and a
+          refreshing environment where everyone can enjoy outdoor activities.
+        </p>
+      </section>
+
+      {/* Activities Section */}
+      <section className="bg-gray-100 py-16 px-6 md:px-20">
+        <h2 className="text-3xl font-bold text-center mb-10">
+          Our Activities
+        </h2>
+        <div className="grid md:grid-cols-3 gap-8 text-center">
+          <div className="p-6 bg-white rounded-xl shadow hover:shadow-lg">
+            <h3 className="text-xl font-semibold mb-2">⚽ Football Ground</h3>
+            <p>Spacious football field for matches and training sessions.</p>
+          </div>
+          <div className="p-6 bg-white rounded-xl shadow hover:shadow-lg">
+            <h3 className="text-xl font-semibold mb-2">🏏 Cricket Pitch</h3>
+            <p>Well-maintained cricket pitch for friendly and professional games.</p>
+          </div>
+          <div className="p-6 bg-white rounded-xl shadow hover:shadow-lg">
+            <h3 className="text-xl font-semibold mb-2">🛝 Kids Play Area</h3>
+            <p>Swings, slides, and fun rides for children to enjoy safely.</p>
+          </div>
         </div>
-      </main>
-      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
-      </footer>
-    </div>
+      </section>
+
+      {/* Contact Section */}
+      <section className="py-16 px-6 md:px-20 text-center">
+        <h2 className="text-3xl font-bold mb-6">Contact Us</h2>
+        <p className="text-lg">📍 Near Central Park, Karachi, Pakistan</p>
+        <p className="text-lg">📞 +92 301 1234567</p>
+        <p className="text-lg">📧 info@cityplayground.pk</p>
+      </section>
+    </main>
   );
 }
